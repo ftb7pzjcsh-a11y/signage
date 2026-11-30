@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-30T08:21:16.800Z",
+ "fetched_at": "2026-11-30T21:35:10.174Z",
  "source": "Journal of the United Nations — Official meetings (journal.un.org)",
  "location": "New York",
  "days": [
@@ -91,7 +91,7 @@
      "room": "Security Council Chamber",
      "roomCode": "SCC",
      "from": "2026-11-30T10:00:00",
-     "to": "2026-11-30T11:00:00",
+     "to": "2026-11-30T13:00:00",
      "showFrom": true,
      "showTo": false,
      "intergov": true,
@@ -100,6 +100,25 @@
      "following": false,
      "informal": false,
      "link": "https://journal.un.org/en/meeting/Officials/fee015b8-3888-4ced-8fbb-a441dbc7b3e7/2026-11-30"
+    },
+    {
+     "id": "21581569-0bba-4516-bf12-0db65e9517c7",
+     "body": "Security Council",
+     "bodyFull": "Security Council",
+     "title": "10280th meeting",
+     "session": "",
+     "room": "Security Council Chamber",
+     "roomCode": "SCC",
+     "from": "2026-11-30T11:00:01",
+     "to": "2026-11-30T13:00:00",
+     "showFrom": true,
+     "showTo": false,
+     "intergov": true,
+     "closed": false,
+     "cancelled": true,
+     "following": false,
+     "informal": false,
+     "link": "https://journal.un.org/en/meeting/Officials/21581569-0bba-4516-bf12-0db65e9517c7/2026-11-30"
     },
     {
      "id": "a76ae132-9e2a-4f32-aa38-7aee455f69b1",
@@ -115,7 +134,7 @@
      "showTo": false,
      "intergov": true,
      "closed": true,
-     "cancelled": false,
+     "cancelled": true,
      "following": false,
      "informal": true,
      "link": "https://journal.un.org/en/meeting/Officials/a76ae132-9e2a-4f32-aa38-7aee455f69b1/2026-11-30"
@@ -138,25 +157,6 @@
      "following": false,
      "informal": true,
      "link": "https://journal.un.org/en/meeting/Officials/2b5e9fa4-7c8b-4b3a-9416-f7d6b984c89d/2026-11-30"
-    },
-    {
-     "id": "21581569-0bba-4516-bf12-0db65e9517c7",
-     "body": "Security Council",
-     "bodyFull": "Security Council",
-     "title": "10280th meeting",
-     "session": "",
-     "room": "Security Council Chamber",
-     "roomCode": "SCC",
-     "from": "2026-11-30T12:00:01",
-     "to": "2026-11-30T13:00:00",
-     "showFrom": true,
-     "showTo": false,
-     "intergov": true,
-     "closed": false,
-     "cancelled": false,
-     "following": false,
-     "informal": false,
-     "link": "https://journal.un.org/en/meeting/Officials/21581569-0bba-4516-bf12-0db65e9517c7/2026-11-30"
     },
     {
      "id": "19850551-bd62-4b23-9cb2-61df08025938",
@@ -235,6 +235,25 @@
      "link": "https://journal.un.org/en/meeting/Officials/ff22bbed-f553-442b-a0cb-aae7d8645ab0/2026-11-30"
     },
     {
+     "id": "dae170c6-6abe-415c-85c5-38456979c6cb",
+     "body": "Security Council",
+     "bodyFull": "Security Council",
+     "title": "10280th meeting",
+     "session": "",
+     "room": "Security Council Chamber",
+     "roomCode": "SCC",
+     "from": "2026-11-30T16:30:00",
+     "to": "2026-11-30T18:00:00",
+     "showFrom": true,
+     "showTo": false,
+     "intergov": true,
+     "closed": false,
+     "cancelled": false,
+     "following": false,
+     "informal": false,
+     "link": "https://journal.un.org/en/meeting/Officials/dae170c6-6abe-415c-85c5-38456979c6cb/2026-11-30"
+    },
+    {
      "id": "c5e6144d-5e50-408c-bdb8-c19b8217b476",
      "body": "Security Council",
      "bodyFull": "Security Council",
@@ -242,7 +261,7 @@
      "session": "",
      "room": "Trusteeship Council Chamber",
      "roomCode": "TRI",
-     "from": "2026-11-30T16:30:00",
+     "from": "2026-11-30T17:00:00",
      "to": "2026-11-30T18:00:00",
      "showFrom": true,
      "showTo": false,
@@ -276,6 +295,25 @@
      "following": false,
      "informal": true,
      "link": "https://journal.un.org/en/meeting/Officials/d81a845c-7fb9-4d77-9d5f-6cea58685480/2026-12-01"
+    },
+    {
+     "id": "a466b9d2-e93a-4450-b4fc-96edf462d553",
+     "body": "ACABQ",
+     "bodyFull": "Advisory Committee on Administrative and Budgetary Questions",
+     "title": "Meeting (also with virtual participation)",
+     "session": "",
+     "room": "Conference Room 10",
+     "roomCode": "10",
+     "from": "2026-12-01T10:00:00",
+     "to": "2026-12-01T13:00:00",
+     "showFrom": true,
+     "showTo": true,
+     "intergov": true,
+     "closed": true,
+     "cancelled": false,
+     "following": false,
+     "informal": false,
+     "link": "https://journal.un.org/en/meeting/Officials/a466b9d2-e93a-4450-b4fc-96edf462d553/2026-12-01"
     },
     {
      "id": "1073e59d-0e5b-4ae4-a2c9-57d6d393728f",
@@ -352,6 +390,25 @@
      "following": false,
      "informal": false,
      "link": "https://journal.un.org/en/meeting/Officials/6a2c59c5-2e9c-4815-b70a-b84f7229f846/2026-12-01"
+    },
+    {
+     "id": "57fbda94-47f5-46bd-9dba-4eb4b3f5fc17",
+     "body": "ACABQ",
+     "bodyFull": "Advisory Committee on Administrative and Budgetary Questions",
+     "title": "Meeting (also with virtual participation)",
+     "session": "",
+     "room": "Conference Room 10",
+     "roomCode": "10",
+     "from": "2026-12-01T15:00:00",
+     "to": "2026-12-01T18:00:00",
+     "showFrom": true,
+     "showTo": true,
+     "intergov": true,
+     "closed": true,
+     "cancelled": false,
+     "following": false,
+     "informal": false,
+     "link": "https://journal.un.org/en/meeting/Officials/57fbda94-47f5-46bd-9dba-4eb4b3f5fc17/2026-12-01"
     },
     {
      "id": "9348a92b-0c3c-4ec7-9b3f-983ad9b52396",
