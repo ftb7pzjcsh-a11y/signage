@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T10:13:35.492Z",
+ "fetched_at": "2026-12-07T23:50:52.671Z",
  "source": "Journal of the United Nations — Official meetings (journal.un.org)",
  "location": "New York",
  "days": [
@@ -107,23 +107,23 @@
      "link": "https://journal.un.org/en/meeting/Officials/32f008b4-935c-46db-8322-83c76f80dd4e/2026-12-08"
     },
     {
-     "id": "672576ed-b76e-4447-804e-78949ab4755b",
-     "body": "General Assembly",
-     "bodyFull": "General Assembly",
-     "title": "48th plenary meeting",
-     "session": "Eighty-first session",
-     "room": "General Assembly Hall",
-     "roomCode": "GA",
+     "id": "fa590f9d-c0e6-4c0f-9d13-aa875fdde175",
+     "body": "ACABQ",
+     "bodyFull": "Advisory Committee on Administrative and Budgetary Questions",
+     "title": "Meeting (also with virtual participation)",
+     "session": "",
+     "room": "Conference Room 10",
+     "roomCode": "10",
      "from": "2026-12-08T10:00:00",
      "to": "2026-12-08T13:00:00",
      "showFrom": true,
-     "showTo": false,
+     "showTo": true,
      "intergov": true,
-     "closed": false,
+     "closed": true,
      "cancelled": false,
      "following": false,
      "informal": false,
-     "link": "https://journal.un.org/en/meeting/Officials/672576ed-b76e-4447-804e-78949ab4755b/2026-12-08"
+     "link": "https://journal.un.org/en/meeting/Officials/fa590f9d-c0e6-4c0f-9d13-aa875fdde175/2026-12-08"
     },
     {
      "id": "4f9bf99a-78e4-496b-9db5-0e39dfd0a51d",
@@ -162,6 +162,44 @@
      "following": false,
      "informal": false,
      "link": "https://journal.un.org/en/meeting/Officials/8d18d55b-c618-458f-87ff-d3f8cd17a474/2026-12-08"
+    },
+    {
+     "id": "6db7e8a4-9819-4bcb-aed2-3a80f79d54ec",
+     "body": "ACABQ",
+     "bodyFull": "Advisory Committee on Administrative and Budgetary Questions",
+     "title": "Meeting (also with virtual participation)",
+     "session": "",
+     "room": "Conference Room 10",
+     "roomCode": "10",
+     "from": "2026-12-08T15:00:00",
+     "to": "2026-12-08T18:00:00",
+     "showFrom": true,
+     "showTo": true,
+     "intergov": true,
+     "closed": true,
+     "cancelled": false,
+     "following": false,
+     "informal": false,
+     "link": "https://journal.un.org/en/meeting/Officials/6db7e8a4-9819-4bcb-aed2-3a80f79d54ec/2026-12-08"
+    },
+    {
+     "id": "1a726027-6615-4b04-aeb6-5e00847286db",
+     "body": "General Assembly",
+     "bodyFull": "General Assembly",
+     "title": "Informal consultations on the midterm review of the Doha Programme of Action for the Least Developed Countries",
+     "session": "Eighty-first session",
+     "room": "Economic and Social Council Chamber",
+     "roomCode": "ECOSOC",
+     "from": "2026-12-08T15:00:00",
+     "to": "2026-12-08T18:00:00",
+     "showFrom": true,
+     "showTo": false,
+     "intergov": true,
+     "closed": true,
+     "cancelled": false,
+     "following": false,
+     "informal": true,
+     "link": "https://journal.un.org/en/meeting/Officials/1a726027-6615-4b04-aeb6-5e00847286db/2026-12-08"
     }
    ]
   }
