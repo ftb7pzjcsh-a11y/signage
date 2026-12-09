@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-09T06:09:51.722Z",
+ "fetched_at": "2026-12-09T20:54:04.450Z",
  "source": "Journal of the United Nations — Official meetings (journal.un.org)",
  "location": "New York",
  "days": [
@@ -126,6 +126,44 @@
    "date": "2026-12-10",
    "meetings": [
     {
+     "id": "39b9727f-84f3-4cee-ac93-ea9385a22841",
+     "body": "Global Mechanism on developments in the field of information and communications technologies in the context of international security and advancing responsible State behaviour in the use of information and communications technologies",
+     "bodyFull": "Global Mechanism on developments in the field of information and communications technologies in the context of international security and advancing responsible State behaviour in the use of information and communications technologies",
+     "title": "Dedicated thematic group meeting",
+     "session": "",
+     "room": "Conference Room 1",
+     "roomCode": "1",
+     "from": "2026-12-10T10:00:00",
+     "to": "2026-12-10T13:00:00",
+     "showFrom": true,
+     "showTo": true,
+     "intergov": true,
+     "closed": false,
+     "cancelled": false,
+     "following": false,
+     "informal": false,
+     "link": "https://journal.un.org/en/meeting/Officials/39b9727f-84f3-4cee-ac93-ea9385a22841/2026-12-10"
+    },
+    {
+     "id": "7ed7d586-ff59-446d-8bb1-bea4f5eb2221",
+     "body": "ACABQ",
+     "bodyFull": "Advisory Committee on Administrative and Budgetary Questions",
+     "title": "Meeting (also with virtual participation)",
+     "session": "",
+     "room": "Conference Room 10",
+     "roomCode": "10",
+     "from": "2026-12-10T10:00:00",
+     "to": "2026-12-10T13:00:00",
+     "showFrom": true,
+     "showTo": true,
+     "intergov": true,
+     "closed": true,
+     "cancelled": false,
+     "following": false,
+     "informal": false,
+     "link": "https://journal.un.org/en/meeting/Officials/7ed7d586-ff59-446d-8bb1-bea4f5eb2221/2026-12-10"
+    },
+    {
      "id": "6096251b-a12d-421f-a3f5-06267508be84",
      "body": "Fifth Committee",
      "bodyFull": "Fifth Committee",
@@ -143,6 +181,44 @@
      "following": false,
      "informal": true,
      "link": "https://journal.un.org/en/meeting/Officials/6096251b-a12d-421f-a3f5-06267508be84/2026-12-10"
+    },
+    {
+     "id": "7b1a11cc-eee8-4bc1-88a3-d6f273547369",
+     "body": "Global Mechanism on developments in the field of information and communications technologies in the context of international security and advancing responsible State behaviour in the use of information and communications technologies",
+     "bodyFull": "Global Mechanism on developments in the field of information and communications technologies in the context of international security and advancing responsible State behaviour in the use of information and communications technologies",
+     "title": "Dedicated thematic group meeting",
+     "session": "",
+     "room": "Conference Room 1",
+     "roomCode": "1",
+     "from": "2026-12-10T15:00:00",
+     "to": "2026-12-10T18:00:00",
+     "showFrom": true,
+     "showTo": true,
+     "intergov": true,
+     "closed": false,
+     "cancelled": false,
+     "following": false,
+     "informal": false,
+     "link": "https://journal.un.org/en/meeting/Officials/7b1a11cc-eee8-4bc1-88a3-d6f273547369/2026-12-10"
+    },
+    {
+     "id": "51eb5aab-f16b-406d-9a84-2cd2798126bb",
+     "body": "ACABQ",
+     "bodyFull": "Advisory Committee on Administrative and Budgetary Questions",
+     "title": "Meeting (also with virtual participation)",
+     "session": "",
+     "room": "Conference Room 10",
+     "roomCode": "10",
+     "from": "2026-12-10T15:00:00",
+     "to": "2026-12-10T18:00:00",
+     "showFrom": true,
+     "showTo": true,
+     "intergov": true,
+     "closed": true,
+     "cancelled": false,
+     "following": false,
+     "informal": false,
+     "link": "https://journal.un.org/en/meeting/Officials/51eb5aab-f16b-406d-9a84-2cd2798126bb/2026-12-10"
     }
    ]
   }
