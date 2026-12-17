@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T19:26:36.629Z",
+ "fetched_at": "2026-12-17T00:59:33.089Z",
  "source": "Journal of the United Nations — Official meetings (journal.un.org)",
  "location": "New York",
  "days": [
@@ -86,25 +86,6 @@
      "following": false,
      "informal": true,
      "link": "https://journal.un.org/en/meeting/Officials/4977d03f-d23c-4b3b-aefb-64e7f30b8920/2026-12-17"
-    },
-    {
-     "id": "f1ef8e79-517f-46c5-8f77-179bd63f6c71",
-     "body": "General Assembly",
-     "bodyFull": "General Assembly",
-     "title": "54th plenary meeting",
-     "session": "Eighty-first session",
-     "room": "General Assembly Hall",
-     "roomCode": "GA",
-     "from": "2026-12-17T10:00:00",
-     "to": "2026-12-17T13:00:00",
-     "showFrom": true,
-     "showTo": false,
-     "intergov": true,
-     "closed": false,
-     "cancelled": false,
-     "following": false,
-     "informal": false,
-     "link": "https://journal.un.org/en/meeting/Officials/f1ef8e79-517f-46c5-8f77-179bd63f6c71/2026-12-17"
     },
     {
      "id": "bcff95b4-d968-4c26-92a8-95be509eb1c9",
